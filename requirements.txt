@@ -1,0 +1,5 @@
+customtkinter>=5.2
+tkintermapview>=1.29
+requests>=2.31
+matplotlib>=3.7
+keyring>=25.0

@@ -1,0 +1,6 @@
+alumno,tutor,turno,colonia,lat,lon,pagador
+Alumno de prueba 1,Tutor de prueba,Matutino,Ejemplo A,21.13,-101.70,Padre
+Alumno de prueba 2,Tutor de prueba,Matutino,Ejemplo B,21.14,-101.69,Compartido
+Alumno de prueba 3,Tutor de prueba,Vespertino,Ejemplo C,21.15,-101.71,Escuela
+Registro inválido texto,Tutor de prueba,Matutino,Ejemplo,abc,-101.70,Padre
+Registro inválido fuera de zona,Tutor de prueba,Matutino,Ejemplo,0,0,Padre
